@@ -25,7 +25,7 @@
 
 | 項目 | 仕様 |
 |---|---|
-| **製品名** | ふそうのAI青色申告 27（株式会社扶桑モビリティ） |
+| **製品名** | ふそうのAI青色申告 27 |
 | **対応OS** | Windows 11 |
 | **トランスポート** | ローカル `stdio`（改行区切り JSON-RPC 2.0） |
 | **公開ツール設計** | 4メタツール抽象化型（`list_operations` / `describe_operation` / `resolve_codes` / `invoke_operation`） |
