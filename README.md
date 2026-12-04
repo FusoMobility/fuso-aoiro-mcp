@@ -1,8 +1,8 @@
 # ふそうのAI青色申告 27 — 公式MCP連携ガイド＆プロンプト集
 
-[![Official Website](https://img.shields.io/badge/Official-Website-2f6fb0)](https://www.mobility.co.jp/kaikei/)
-[![MCP Guide](https://img.shields.io/badge/MCP-Specification-0284c7)](https://www.mobility.co.jp/kaikei/mcp.html)
-[![OS](https://img.shields.io/badge/OS-Windows%2011-0c2a4c)](https://www.mobility.co.jp/kaikei/download.html)
+[![公式サイト](https://img.shields.io/badge/公式サイト-ふそうのAI青色申告%2027-2f6fb0)](https://www.mobility.co.jp/kaikei/)
+[![MCP連携仕様](https://img.shields.io/badge/MCP連携-仕様ページ-0284c7)](https://www.mobility.co.jp/kaikei/mcp.html)
+[![対応OS](https://img.shields.io/badge/対応OS-Windows%2011-0c2a4c)](https://www.mobility.co.jp/kaikei/download.html)
 
 個人事業主・フリーランス向けの買い切り型Windows用青色申告・確定申告ソフト **「[ふそうのAI青色申告 27](https://www.mobility.co.jp/kaikei/)」** に標準搭載されている、**ローカルMCP（Model Context Protocol）サーバー**の公式連携ガイドおよび実践プロンプト集です。
 
@@ -67,15 +67,3 @@
 * **セットアップマニュアル**：https://www.mobility.co.jp/kaikei/manual/feature/ai-setup.html
 * **パスワード保護データのAI操作手順**：https://www.mobility.co.jp/kaikei/manual/feature/password-protected-office.html
 * **お役立ちコラム（MCP対応会計ソフト比較）**：https://www.mobility.co.jp/kaikei/column/003_ai-accounting-software-comparison.html
-
----
-
-## English Summary
-
-**Fuso AI Aoiro Shinkoku 27** (`ふそうのAI青色申告 27`) is a Windows 11 desktop accounting and Japanese blue-return tax filing software for sole proprietors and freelancers, developed by **Fuso Mobility Co., Ltd.**
-
-It comes with a built-in local **MCP (Model Context Protocol) server** (`stdio`) that exposes ~280 operations across 76 categories via 4 meta-tools (`list_operations`, `describe_operation`, `resolve_codes`, `invoke_operation`)—covering everything from daily journal entries and PDF receipt attachments to financial statements and Japanese e-Tax (`.xtx`) export.
-
-* **One-click setup**: Built-in "AI Integration Setup" automatically configures Claude Desktop, Claude Code, Cursor, VS Code (Copilot), Windsurf, Antigravity, Gemini CLI, and GitHub Copilot CLI.
-* **Local & secure**: Runs locally on Windows 11 with 3-tier permission control (Read-only / Write / Dangerous operations) and no external API key required for the accounting server itself.
-* **Note**: This repository provides documentation and prompt templates only. The application binary is proprietary software (30-day free trial available without registration at https://www.mobility.co.jp/kaikei/download.html).
